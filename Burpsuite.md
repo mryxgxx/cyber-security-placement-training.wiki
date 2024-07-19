@@ -4,7 +4,7 @@ s-3: Using "ls" command view the downloaded payload.
 s-4: Open burpsuite,click on proxy and turnoff intercept.
 s-5: Open firefox type "testfire" click on 1st link.
 s-6: Enter login id and password then turnon intercept now you can see the loginid and password.
-s-7: Right on intercept and select "send to intruder",now the intruder tab changes to oranges colour.
+s-7: Right click on intercept and select "send to intruder",now the intruder tab changes to orange colour.
 s-8: On the intruder select password and add $ symbol on both ends.
 s-9: Then click on payloads and load the payload from the downloaded file and select start attack.
 s-10: When the attack gets started we can see the payload,status code,error,timeout,length and comments.
