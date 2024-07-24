@@ -1,4 +1,4 @@
-step 1: In the cisco packet tracer connect the computer to the switch.
+****step 1: In the cisco packet tracer connect the computer to the switch.
 
 step 2: Then connect the switch to the 2 servers.
 
@@ -18,4 +18,5 @@ step 5: Open the web browser in the computer device and enter the rathinam.in to
 
 
 ![Screenshot 2024-07-24 095808](https://github.com/user-attachments/assets/7547a599-1ede-433e-9700-8754363d39cd)
+![Screenshot (29)](https://github.com/user-attachments/assets/0d4089a9-a5e2-4497-b6f5-7d0d3f03790d)
 
